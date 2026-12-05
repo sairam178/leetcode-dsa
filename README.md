@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/sairam178/leetcode-dsa/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/sairam178/leetcode-dsa/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/sairam178/leetcode-dsa/tree/master/0709-to-lower-case) |
+| [1143-longest-common-subsequence](https://github.com/sairam178/leetcode-dsa/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sairam178/leetcode-dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sairam178/leetcode-dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/sairam178/leetcode-dsa/tree/master/3498-reverse-degree-of-a-string) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/sairam178/leetcode-dsa/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/sairam178/leetcode-dsa/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/sairam178/leetcode-dsa/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/sairam178/leetcode-dsa/tree/master/1143-longest-common-subsequence) |
 | [1406-stone-game-iii](https://github.com/sairam178/leetcode-dsa/tree/master/1406-stone-game-iii) |
 ## Number Theory
 |  |
@@ -461,4 +463,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sairam178/leetcode-dsa/tree/master/3331-find-subtree-sizes-after-changes) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/sairam178/leetcode-dsa/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
