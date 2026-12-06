@@ -16,6 +16,7 @@ public:
                 vis[u]=true;
                 cost+=w;
                 for(int i=0;i<v;i++){
+                    if(!vis[i]){
                     int x=points[u][0];
                     int y=points[u][1];
                     int x1 = points[i][0];
@@ -25,7 +26,7 @@ public:
                   
                         pq.push({wt,i});
                     
-                }
+                }}
             }
         }
         return cost;
